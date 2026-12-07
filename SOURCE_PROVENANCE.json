@@ -1,0 +1,54 @@
+{
+  "format": "epoch-paper-scoped-provenance-v2",
+  "scope": "paper-scoped supplementary implementation",
+  "paper_experiments": [
+    "AlgoTune",
+    "Math14",
+    "AgentHPO"
+  ],
+  "reported_methods": [
+    "epoch",
+    "ai-scientist-v1",
+    "ai-scientist-v2",
+    "openevolve",
+    "adaevolve"
+  ],
+  "registered_model": "DeepSeek-V4-Flash",
+  "registered_seeds": [
+    2026081901,
+    2026081902,
+    2026081903
+  ],
+  "discovery_case_ids": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6"
+  ],
+  "module_count": 80,
+  "line_count": 13258,
+  "test_file_count": 21,
+  "lean_file_count": 149,
+  "external_asset_test_file_count": 0,
+  "entrypoints": [
+    "epoch.cli",
+    "epoch.runtime.experiment_executor",
+    "epoch.runtime.experiment_replay",
+    "epoch.verification.project",
+    "epoch.verification.package",
+    "epoch.verification.benchmark_summary",
+    "epoch.verification.lean"
+  ],
+  "external_boundaries": [
+    "official AlgoTune and Math14 task repositories and frozen endpoints",
+    "raw task-method-seed cells and model traffic",
+    "AgentHPO task implementations and raw ablation traces",
+    "external discovery bridges named in discoveries/claim-boundaries.json"
+  ]
+}
