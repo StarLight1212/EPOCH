@@ -1,0 +1,45 @@
+{
+    "status": "MEDIAN23_SEMANTIC_POLICY_AND_GLOBAL_CERTIFICATES_LEAN_PASS",
+    "lean_version": "4.19.0",
+    "verified": [
+      "generic comparison-tree cost semantics",
+      "candidate and solved-leaf rank semantics",
+      "addRelation preservation on the selected branch",
+      "removeItem and recursive reduceProblem target-model preservation",
+      "valid relabeling is bijective and preserves target models",
+      "well-founded residual-policy semantic soundness by budget descent",
+      "seven-item prefix semantic soundness and preservation of distinguished index zero",
+      "raw residual target models survive makeResidualFor reduction and checked terminal transfers compose with checked residual policies",
+      "an explicit common-order side criterion is sufficient to construct every raw residual rank model and target item",
+      "all 16 final prefix/residual DAGs: 4100 prefix nodes and 9200 residual nodes",
+      "1454 hard-class transfer certificates and 11208192 hard occurrences",
+      "hard-class old relations, unique rank-eight selections, and 8/8 side sizes",
+      "global class distinctness and 1439190016-path arithmetic accounting"
+    ],
+    "negative_controls": [
+      "rank-decrement deletion rejected",
+      "invalid relabel-rank transport rejected",
+      "strict zero-budget leaf bound rejected",
+      "distinguished prefix-index drift rejected by the repaired checker",
+      "missing hard class and false semantic-guard theorem rejected",
+      "positive sources recompiled after every negative control"
+    ],
+    "receipts": [
+      "benchmarks/discovery/epoch_median23_rank_semantics_lean_20260917.json",
+      "benchmarks/discovery/epoch_median23_reduction_soundness_lean_20260917.json",
+      "benchmarks/discovery/epoch_median23_relabel_soundness_lean_20260917.json",
+      "benchmarks/discovery/epoch_median23_policy_soundness_lean_20260917.json",
+      "benchmarks/discovery/epoch_median23_prefix_soundness_lean_20260917.json",
+      "benchmarks/discovery/epoch_median23_transfer_soundness_lean_20260917.json",
+      "benchmarks/discovery/epoch_median23_final_policy_library_lean_20260917.json",
+      "benchmarks/discovery/epoch_median23_global_lean_20260917.json"
+    ],
+    "pending": [
+      "derive every field of the verified CommonResidualData criterion from each concrete V279 hard-class and prefix state",
+      "bind the original V279 traversal and its 1439190016-path census to a Lean decision tree",
+      "admit V_12(23)<=54 only after those two bridges",
+      "external selection-theory priority review and optimality"
+    ],
+    "claim_boundary": "Lean now verifies the reusable semantics, every retained policy DAG, every hard-class transfer, the general common-order criterion, raw-to-reduced residual preservation, the new semantic guards, and global certificate accounting. It does not yet instantiate every CommonResidualData field from the concrete V279 states or formalize the original V279 census, so V_12(23)<=54 remains an internally proved exact-computation candidate rather than a fully Lean-admitted theorem."
+  }
+  

@@ -1,0 +1,103 @@
+{
+    "format": "epoch-compact-4plus6-claim-boundaries-v1",
+    "lean_version": "4.19.0",
+    "mathlib_version": "v4.19.0",
+    "cases": [
+      {
+        "id": "A1",
+        "track": "algorithm",
+        "title": "Reverse 2-adic transfer plus Hasse/CEGIS",
+        "status": "CORE_LEAN_EXTERNAL_BRIDGE",
+        "entrypoints": ["FirstOrderTransfer", "SS444"],
+        "included_scope": "Generic first-order transfer kernel and the frozen 30-path, 1600-coordinate ss444 Hasse identity.",
+        "external_boundary": "The 43-formula portfolio, search completeness, st444 bound, historical priority, and optimality are external."
+      },
+      {
+        "id": "A2",
+        "track": "algorithm",
+        "title": "Hyperfactor plus AES multi-output sharing",
+        "status": "EXECUTABLE_CERTIFICATE",
+        "entrypoints": ["BooleanSharing"],
+        "included_scope": "Boolean factor-sharing kernel and frozen arithmetic.",
+        "external_boundary": "The full QASM, 256-input simulation, optimizer trace, runtime relevance, and record status are not established by this Lean demo."
+      },
+      {
+        "id": "A3",
+        "track": "algorithm",
+        "title": "All-parameter Big-centroid constructor",
+        "status": "CORE_LEAN_EXTERNAL_BRIDGE",
+        "entrypoints": ["FirstOrderDegeneration"],
+        "included_scope": "Powered-path derivative, cancellation, and first-order target identity.",
+        "external_boundary": "Cauchy-star interpolation, full constructor assembly, generic lower bound, and priority remain external."
+      },
+      {
+        "id": "A4",
+        "track": "algorithm",
+        "title": "Median of 23 in at most 54 comparisons",
+        "status": "CORE_LEAN_EXTERNAL_BRIDGE",
+        "entrypoints": ["Median23TransferSoundness"],
+        "included_scope": "Semantic reduction, transfer, policy soundness, and common-order criterion core.",
+        "external_boundary": "The concrete census binding and every hard-class instantiation are not replayed by the compact entry point; do not infer a full Lean proof or optimality."
+      },
+      {
+        "id": "M1",
+        "track": "math",
+        "title": "Hypercube inequality and equality classification",
+        "status": "FULL_LEAN",
+        "entrypoints": ["EqualityClassification"],
+        "included_scope": "Determinant-polynomial inequality for every positive dimension and the homogeneous equality classification for dimensions at least three.",
+        "external_boundary": "Euclidean-volume and zonoid interpretation, historical priority, novelty, and external review remain separate."
+      },
+      {
+        "id": "M2",
+        "track": "math",
+        "title": "H-beta front-loading counterexample",
+        "status": "CORE_LEAN_EXTERNAL_BRIDGE",
+        "entrypoints": ["HBetaRadial"],
+        "included_scope": "The concrete nine-element M195313 counterexample and exact H-beta vector.",
+        "external_boundary": "The one- and two-parameter infinite-family theorem is not included as a Lean theorem."
+      },
+      {
+        "id": "M3",
+        "track": "math",
+        "title": "Three-state K nonnegativity mixing core",
+        "status": "CORE_LEAN_EXTERNAL_BRIDGE",
+        "entrypoints": ["MixingClosure"],
+        "included_scope": "Exact boundary-to-interior mixing closure and endpoints.",
+        "external_boundary": "Large boundary certificates, spectral theorem, equality classification, and any general Sidorenko claim remain external."
+      },
+      {
+        "id": "M4",
+        "track": "math",
+        "title": "Symmetric Big-centroid and Full Perazzo core",
+        "status": "CORE_LEAN_EXTERNAL_BRIDGE",
+        "entrypoints": ["FirstOrderDegeneration", "BinaryTangentBlock"],
+        "included_scope": "First-order degeneration and the degree-d binary tangent moment-filter identity.",
+        "external_boundary": "Vandermonde weights, Cauchy-star assembly, Schur-Kneser lower bound, exact rank equality, and saturation geometry remain external."
+      },
+      {
+        "id": "M5",
+        "track": "math",
+        "title": "Heisenberg finite packet determinant core",
+        "status": "CORE_LEAN_EXTERNAL_BRIDGE",
+        "entrypoints": ["FinitePacketDeterminant"],
+        "included_scope": "Reverse-characteristic-polynomial evaluation and the finite packet determinant formula.",
+        "external_boundary": "Representation classification, packet multiplicities, resultants, analytic limits, and chain classification remain external."
+      },
+      {
+        "id": "M6",
+        "track": "math",
+        "title": "Online permutation embedding critical identities",
+        "status": "CORE_LEAN_EXTERNAL_BRIDGE",
+        "entrypoints": ["CriticalIdentity"],
+        "included_scope": "Critical-equation rewrite, critical value, and logarithmic-coefficient normalization.",
+        "external_boundary": "Positive-root uniqueness, recurrence asymptotics, the second-order theorem, and global extremality remain external."
+      }
+    ]
+  }
+  
+  
+  
+  
+  
+  

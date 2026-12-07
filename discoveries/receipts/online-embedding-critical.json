@@ -1,0 +1,22 @@
+{
+    "format": "epoch-online-embedding-critical-lean-receipt",
+    "lean_version": "4.19.0",
+    "negative_exit": 1,
+    "not_verified": [
+      "existence and uniqueness of the positive root",
+      "Bellman recurrence asymptotics",
+      "the second-order o(1) theorem or global extremality"
+    ],
+    "positive_exit": 0,
+    "positive_recheck_exit": 0,
+    "source": "formal/online_embedding/CriticalIdentity.lean",
+    "source_sha256": "3578da3fa15043b9dca272485e1ce25e9947c7e74e02b64ba587edd063b9beef",
+    "status": "ONLINE_EMBEDDING_CRITICAL_IDENTITY_LEAN_PASS",
+    "verified": [
+      "critical equation rewrite via sinh(2u)",
+      "critical variational value cosh(u)^2/4",
+      "exact logarithmic-coefficient normalization"
+    ],
+    "version": 1
+  }
+  

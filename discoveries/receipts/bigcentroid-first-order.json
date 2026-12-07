@@ -1,0 +1,24 @@
+{
+    "format": "epoch-bigcentroid-first-order-lean-receipt",
+    "lean_version": "4.19.0",
+    "negative_exit": 1,
+    "not_verified": [
+      "the all-parameter Cauchy star interpolation identity",
+      "the q+n flattening lower bound",
+      "the full border-rank equality or historical priority"
+    ],
+    "positive_exit": 0,
+    "positive_recheck_exit": 0,
+    "sources": {
+      "formal/bigcentroid/FirstOrderDegeneration.lean": "51f00d5f9e06d63286430ae9a81a37dfe8f67e5083bdadd98c6e5d8b46bb15e2",
+      "formal/reverse2adic/FirstOrderTransfer.lean": "e40e4cb5105e40089cd5e2b3fb90d722e2a7d6c9731e1854969007320ef4981e"
+    },
+    "status": "BIGCENTROID_FIRST_ORDER_DEGENERATION_LEAN_PASS",
+    "verified": [
+      "the first-order coefficient of every powered linear path",
+      "weighted constant and tangent components",
+      "constant cancellation plus tangent identity yields the claimed degeneration kernel"
+    ],
+    "version": 1
+  }
+  

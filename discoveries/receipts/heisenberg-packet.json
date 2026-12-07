@@ -1,0 +1,21 @@
+{
+    "format": "epoch-heisenberg-packet-lean-receipt",
+    "lean_version": "4.19.0",
+    "negative_exit": 1,
+    "not_verified": [
+      "the Heisenberg representation classification supplying each packet charpoly",
+      "complete packet multiplicities and resultants",
+      "the 2^(1/4) or general chain limit and analytic determinant inputs"
+    ],
+    "positive_exit": 0,
+    "positive_recheck_exit": 0,
+    "source": "formal/heisenberg/FinitePacketDeterminant.lean",
+    "source_sha256": "9853fd2e2a21ec383cd3f2a5f413f82ec1c7f0c32a6bcd741e2e27770b4a1c3a",
+    "status": "HEISENBERG_FINITE_PACKET_DETERMINANT_LEAN_PASS",
+    "verified": [
+      "evaluation of the reverse characteristic polynomial as det(I-tM)",
+      "the packet formula det(I-tM)=1-c*t^d from charpolyRev=1-cX^d"
+    ],
+    "version": 1
+  }
+  

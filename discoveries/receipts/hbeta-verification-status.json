@@ -1,0 +1,29 @@
+{
+    "status": "HBETA_M195313_COUNTEREXAMPLE_LEAN_PASS",
+    "lean_version": "4.19.0",
+    "phase1_source": "formal/hbeta/HBetaM195313.lean",
+    "phase1_source_sha256": "905e9176f85a77744659fb8a30c16743d1c0e380358e18d789cc3c3ef019148e",
+    "phase2_source": "formal/hbeta/HBetaRadial.lean",
+    "phase2_source_sha256": "6e1c1f33648e3ab1aca59ad42c41bc749ccfbe60eb1e11120b19b3121352992a",
+    "receipt": "benchmarks/discovery/epoch_hbeta_m195313_lean_phase2_20260917.json",
+    "verified": {
+      "rank_axioms_all_512_subsets": true,
+      "simple_rank_five": true,
+      "basis_count": 67,
+      "flat_layer_counts": [1, 9, 32, 49, 27, 1],
+      "H0": [1, 9, 27, 27, 9, 1],
+      "Hbeta": [1, 9, 31, 32, 9, 1],
+      "delta": [0, 0, 4, 5, 0, 0],
+      "front_loading_gap_h2_minus_h3": -1
+    },
+    "negative_control": "disabling the radial D_beta generator is rejected",
+    "rejected_invariant_control": "multiplying each layer's radial generator by the nonzero scalar (j+1)/j preserves column spaces and is not a valid negative control",
+    "pending": [
+      "one-parameter principal-extension family",
+      "two-parameter principal-extension family",
+      "historical priority",
+      "external matroid/commutative-algebra review"
+    ],
+    "claim_boundary": "The concrete nine-element M195313 front-loading counterexample is Lean-verified. Infinite families and external novelty are not."
+  }
+  

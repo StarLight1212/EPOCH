@@ -1,0 +1,21 @@
+{
+    "format": "epoch-perazzo-binary-block-lean-receipt",
+    "lean_version": "4.19.0",
+    "negative_exit": 1,
+    "not_verified": [
+      "existence of the registered rational Vandermonde weights for every d",
+      "Schur-Kneser lower bound",
+      "full Perazzo exact Waring-rank equality or saturation geometry"
+    ],
+    "positive_exit": 0,
+    "positive_recheck_exit": 0,
+    "source": "formal/perazzo/BinaryTangentBlock.lean",
+    "source_sha256": "9be3c4117275a06bc3493d02badf1bcec6637c7b269969229012f4630242c851",
+    "status": "PERAZZO_BINARY_TANGENT_BLOCK_LEAN_PASS",
+    "verified": [
+      "the degree-d moment filter leaves exactly the k=1 binomial coefficient",
+      "the d-power sum equals W*L^(d-1) over every characteristic-zero field"
+    ],
+    "version": 1
+  }
+  

@@ -1,0 +1,21 @@
+{
+    "format": "epoch-hyperfactor-boolean-lean-receipt",
+    "lean_version": "4.19.0",
+    "negative_exit": 1,
+    "not_verified": [
+      "the 10,696-T AES QASM inside Lean",
+      "optimality or global AES record status"
+    ],
+    "positive_exit": 0,
+    "positive_recheck_exit": 0,
+    "source": "formal/hyperfactor/BooleanSharing.lean",
+    "source_sha256": "09594a81ffa42da1824a5c33f5e1b6e7493294c63323c81b7b4b3c207368c3f5",
+    "status": "HYPERFACTOR_BOOLEAN_SHARING_LEAN_PASS",
+    "verified": [
+      "Boolean XOR/AND factor-sharing identity",
+      "pointwise multi-output lifting",
+      "frozen published-table arithmetic"
+    ],
+    "version": 1
+  }
+  

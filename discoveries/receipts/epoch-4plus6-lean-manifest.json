@@ -1,0 +1,81 @@
+{
+    "format": "epoch-4plus6-main-case-lean-manifest",
+    "version": 1,
+    "date": "2026-09-17",
+    "status": "SCOPED_LEAN_VERIFICATION_COMPLETE",
+    "algorithm_cases": {
+      "reverse_2adic_hasse": {
+        "status": "REVERSE_2ADIC_FIRST_ORDER_TRANSFER_LEAN_PASS",
+        "scope": "generic first-order transfer kernel plus the 30-path, 1600-coordinate ss444 rank-30 Hasse identity",
+        "receipt": "benchmarks/discovery/epoch_reverse2adic_transfer_lean_20260917.json",
+        "receipt_sha256": "0798421b040ce157d45b4afb45185cd5cb01beb0cf39c38bdf74a5333dc1935b",
+        "ss444_status": "SS444_RANK30_HASSE_COORDINATES_LEAN_PASS",
+        "ss444_receipt": "benchmarks/discovery/epoch_ss444_lean_20260917.json",
+        "ss444_receipt_sha256": "9f3306cfed30c2b44a06dd3b5a187f4e887a500b631f043d843a2dc49d203154"
+      },
+      "hyperfactor_aes": {
+        "status": "HYPERFACTOR_BOOLEAN_SHARING_LEAN_PASS",
+        "scope": "Boolean factor-sharing kernel and frozen arithmetic",
+        "receipt": "benchmarks/discovery/epoch_hyperfactor_boolean_lean_20260917.json",
+        "receipt_sha256": "a5150bff151f79a1823867cd1aac965342a7c7ae08542843b49d84ec301186fd"
+      },
+      "bigcentroid_constructor": {
+        "status": "BIGCENTROID_FIRST_ORDER_DEGENERATION_LEAN_PASS",
+        "scope": "powered-path first-order degeneration kernel",
+        "receipt": "benchmarks/discovery/epoch_bigcentroid_first_order_lean_20260917.json",
+        "receipt_sha256": "eaa1e2f84e2b001e4ea66f82ca9016f10b5ad80c8566990834381592ff55e2f5"
+      },
+      "median23": {
+        "status": "MEDIAN23_SEMANTIC_POLICY_AND_GLOBAL_CERTIFICATES_LEAN_PASS",
+        "scope": "semantic policy stack, a sufficient common-order criterion, raw-to-reduced residual transfer, and global certificates; concrete criterion instantiation and census binding remain",
+        "status_file": "formal/median23/verification-status.json",
+        "status_sha256": "721b8da19a595e58ae1096def36f6f7179bc7ac8a4a584cc78700f7a60ca0f58",
+        "transfer_status": "MEDIAN23_COMMON_ORDER_CRITERION_LEAN_PASS",
+        "transfer_receipt": "benchmarks/discovery/epoch_median23_transfer_soundness_lean_20260917.json",
+        "transfer_receipt_sha256": "3a51e38001a768018e21fa0abdcfd713f3fc3a4d5988623218816da760e4dc89"
+      }
+    },
+    "mathematical_cases": {
+      "hypercube": {
+        "status": "HYPERCUBE_POLYNOMIAL_AND_D_GE_THREE_EQUALITY_LEAN_VERIFIED",
+        "scope": "full polynomial theorem and d>=3 equality classification",
+        "status_file": "formal/hypercube/verification-status.json",
+        "status_sha256": "692f0dc2dad2247fabc1c58f826074e2b08e9cacc86ca09fde3472c55a4bb761"
+      },
+      "hbeta": {
+        "status": "HBETA_M195313_COUNTEREXAMPLE_LEAN_PASS",
+        "scope": "concrete nine-element counterexample",
+        "status_file": "formal/hbeta/verification-status.json",
+        "status_sha256": "c0694a774539acd08ce05cb2bbf57bda0d82263cad172b10379fe45742f32b0d"
+      },
+      "three_state_k": {
+        "status": "THREE_STATE_K_MIXING_CLOSURE_LEAN_PASS",
+        "scope": "boundary-to-interior mixing closure",
+        "receipt": "benchmarks/discovery/epoch_three_state_k_mixing_lean_20260917.json",
+        "receipt_sha256": "36c8171b3019554e5363a48fb2a250cf1292273f770ec2b9afc01fa155337bc6"
+      },
+      "symmetric_bigcentroid_perazzo": {
+        "status": "BIGCENTROID_FIRST_ORDER_DEGENERATION_LEAN_PASS",
+        "scope": "first-order degeneration plus the universal degree-d binary tangent block; lower bounds and full rank theorem pending",
+        "receipt": "benchmarks/discovery/epoch_bigcentroid_first_order_lean_20260917.json",
+        "receipt_sha256": "eaa1e2f84e2b001e4ea66f82ca9016f10b5ad80c8566990834381592ff55e2f5",
+        "perazzo_block_status": "PERAZZO_BINARY_TANGENT_BLOCK_LEAN_PASS",
+        "perazzo_block_receipt": "benchmarks/discovery/epoch_perazzo_binary_block_lean_20260917.json",
+        "perazzo_block_receipt_sha256": "33ed49b393524bd0aa97789e524a6c97510639cece125787cacbccd5b695480e"
+      },
+      "heisenberg": {
+        "status": "HEISENBERG_FINITE_PACKET_DETERMINANT_LEAN_PASS",
+        "scope": "reverse-charpoly evaluation and finite packet determinant kernel; representation and analytic limits remain external",
+        "receipt": "benchmarks/discovery/epoch_heisenberg_packet_lean_20260917.json",
+        "receipt_sha256": "47bcf363e686f69126c2c3992292528f86e42c8f436b84d9fdd85e173b4c73d3"
+      },
+      "online_embedding": {
+        "status": "ONLINE_EMBEDDING_CRITICAL_IDENTITY_LEAN_PASS",
+        "scope": "critical-value and coefficient identities, excluding asymptotics",
+        "receipt": "benchmarks/discovery/epoch_online_embedding_critical_lean_20260917.json",
+        "receipt_sha256": "f79cd1e9b0099f8863543ccbd24f64286875c5bfecbf19e20344212d7fc1a69d"
+      }
+    },
+    "claim_boundary": "Scoped Lean verification is complete for every main-case component that is both compact and meaningful to formalize. Large coordinate/QASM/polynomial certificates remain exact external replays, and analytic/representation-theoretic limit inputs are not replaced by cosmetic Lean arithmetic."
+  }
+  

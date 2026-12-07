@@ -1,0 +1,31 @@
+{
+    "format": "epoch-ss444-lean-receipt",
+    "generation_byte_identical": true,
+    "generator": "scripts/generate_epoch_ss444_lean_20260917.py",
+    "generator_sha256": "d13b22786e97d03aba19ff347d109d0e68b5b2898e440f3789cd65f3c53f6a1e",
+    "lean_version": "4.19.0",
+    "negative_exit": 1,
+    "not_verified": [
+      "border-rank optimality or exact F2 rank",
+      "43-formula portfolio",
+      "historical priority and external tensor review"
+    ],
+    "positive_exit": 0,
+    "positive_recheck_exit": 0,
+    "source": "formal/ss444/SS444.lean",
+    "source_sha256": "5c430df03b05b359b875612431aa4f7d1b38bd66f94bc20578b974d8e99927fa",
+    "status": "SS444_RANK30_HASSE_COORDINATES_LEAN_PASS",
+    "verified": {
+      "coefficient_weights": [
+        0,
+        0,
+        64
+      ],
+      "coordinates": 1600,
+      "identity": "sum rank-one paths = epsilon^2 T_ss444 mod epsilon^3",
+      "path_count": 30,
+      "target_weight": 64
+    },
+    "version": 1
+  }
+  

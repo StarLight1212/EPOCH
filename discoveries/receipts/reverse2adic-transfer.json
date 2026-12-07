@@ -1,0 +1,22 @@
+{
+    "format": "epoch-reverse2adic-transfer-lean-receipt",
+    "lean_version": "4.19.0",
+    "negative_exit": 1,
+    "not_verified": [
+      "43-formula portfolio coverage",
+      "individual ss444/st444 coordinate arrays beyond separately retained exact replays",
+      "historical priority or rank optimality"
+    ],
+    "positive_exit": 0,
+    "positive_recheck_exit": 0,
+    "source": "formal/reverse2adic/FirstOrderTransfer.lean",
+    "source_sha256": "e40e4cb5105e40089cd5e2b3fb90d722e2a7d6c9731e1854969007320ef4981e",
+    "status": "REVERSE_2ADIC_FIRST_ORDER_TRANSFER_LEAN_PASS",
+    "verified": [
+      "triple dual-number path expansion over any commutative ring",
+      "base-zero plus tangent-target implies the first-order transfer",
+      "the transfer is equivalent to the two component identities"
+    ],
+    "version": 1
+  }
+  

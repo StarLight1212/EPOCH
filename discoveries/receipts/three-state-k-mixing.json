@@ -1,0 +1,22 @@
+{
+    "format": "epoch-three-state-k-mixing-lean-receipt",
+    "lean_version": "4.19.0",
+    "negative_exit": 1,
+    "not_verified": [
+      "the 62,151-term low-face certificate inside Lean",
+      "the 141,621 positive middle-band coefficients inside Lean",
+      "the full boundary theorem and equality classification"
+    ],
+    "positive_exit": 0,
+    "positive_recheck_exit": 0,
+    "source": "formal/three_state_k/MixingClosure.lean",
+    "source_sha256": "44f86c50b210539abdfb4d4a9669a493787eabe7cf17bf40e3f8e23c85f31627",
+    "status": "THREE_STATE_K_MIXING_CLOSURE_LEAN_PASS",
+    "verified": [
+      "nonnegativity of every coefficient in the constant-kernel mixing identity",
+      "closure from boundary K>=0 to the full three-state interior",
+      "both mixture endpoints"
+    ],
+    "version": 1
+  }
+  
