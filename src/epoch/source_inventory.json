@@ -1,0 +1,8 @@
+{
+  "format": "epoch-paper-scoped-source-inventory-v2",
+  "module_count": 80,
+  "line_count": 13258,
+  "test_file_count": 21,
+  "lean_file_count": 149,
+  "source_alignment": "Paper-scoped implementation for AlgoTune, Math14, AgentHPO summary validation, and the 4+6 headline discovery portfolio; external empirical assets are explicitly excluded."
+}
