@@ -1,0 +1,48 @@
+{
+  "format": "epoch-compact-manuscript-summary-v2",
+  "scope": "rounded values printed in manuscript Tables 1-3; no raw cells, model traffic, or terminal inputs",
+  "protocol": {
+    "model_label": "DeepSeek-V4-Flash",
+    "seeds": [2026081901, 2026081902, 2026081903],
+    "methods": ["EPOCH", "AI-Scientist v1", "AI-Scientist v2", "OpenEvolve", "AdaEvolve"],
+    "algotune_task_count": 12,
+    "algotune_public_rows": 8,
+    "algotune_terminal_rows": 32,
+    "algotune_semantic_calls": 48,
+    "math14_objective_count": 14,
+    "agenthpo_task_count": 6
+  },
+  "algotune": {
+    "table": 1,
+    "official_replay_task_count": 7,
+    "score_scale": "normalized [0,1]",
+    "rows": [
+      {"method": "EPOCH", "development_score": 0.65, "relative_gain_percent": null, "replay_effect": null},
+      {"method": "AdaEvolve", "development_score": 0.53, "relative_gain_percent": 22.60, "replay_effect": 0.04},
+      {"method": "AI-Scientist v1", "development_score": 0.52, "relative_gain_percent": 24.80, "replay_effect": 0.06},
+      {"method": "OpenEvolve", "development_score": 0.50, "relative_gain_percent": 30.10, "replay_effect": 0.09},
+      {"method": "AI-Scientist v2", "development_score": 0.50, "relative_gain_percent": 30.90, "replay_effect": 0.11}
+    ]
+  },
+  "math14": {
+    "table": 2,
+    "rows": [
+      {"method": "EPOCH", "mean_score": 0.57, "relative_gain_percent": null, "rank": 1},
+      {"method": "OpenEvolve", "mean_score": 0.56, "relative_gain_percent": 0.60, "rank": 2},
+      {"method": "AdaEvolve", "mean_score": 0.53, "relative_gain_percent": 7.70, "rank": 3},
+      {"method": "AI-Scientist v2", "mean_score": 0.52, "relative_gain_percent": 9.20, "rank": 4},
+      {"method": "AI-Scientist v1", "mean_score": 0.51, "relative_gain_percent": 10.90, "rank": 5}
+    ]
+  },
+  "agenthpo": {
+    "table": 3,
+    "rows": [
+      {"variant": "Full EPOCH", "normalized_mean": 77.48, "gap": null, "full_wtl": null},
+      {"variant": "No memory", "normalized_mean": 64.32, "gap": -13.17, "full_wtl": "4/0/2"},
+      {"variant": "No proof admission", "normalized_mean": 40.21, "gap": -37.28, "full_wtl": "6/0/0"},
+      {"variant": "No falsifier", "normalized_mean": 35.74, "gap": -41.75, "full_wtl": "4/1/1"},
+      {"variant": "No phase controller", "normalized_mean": 21.89, "gap": -55.59, "full_wtl": "5/0/1"}
+    ]
+  },
+  "claim_boundary": "This file audits rounded manuscript values only. It is not a rerun and contains no seed-level or task-level empirical records."
+}

@@ -1,0 +1,81 @@
+{
+    "format": "epoch-paper-baseline-lock",
+    "version": 2,
+    "as_of": "2026-08-30",
+    "methods": [
+      {
+        "method": "ai-scientist-v1",
+        "repository": "https://github.com/SakanaAI/AI-Scientist.git",
+        "commit": "1de1dbc1f4ee2c5f61e9c94348d55eb51d7fa2eb",
+        "entrypoint": "launch_scientist.py",
+        "license": "Apache-2.0",
+        "patches": [
+          {
+            "path": "integrations/autoresearch_neutral.py",
+            "sha256": "617dade4f112d1a0251c12333934421bd3345ce9734d2ed953a237dc68a4b61a"
+          },
+          {
+            "path": "integrations/ai-scientist-v1/run_neutral.py",
+            "sha256": "1562c1a53eebec62ed2c906979c86163c198f4458fcb4e465bff280ca06e622a"
+          }
+        ]
+      },
+      {
+        "method": "ai-scientist-v2",
+        "repository": "https://github.com/SakanaAI/AI-Scientist-v2.git",
+        "commit": "96bd51617cfdbb494a9fc283af00fe090edfae48",
+        "entrypoint": "launch_scientist_bfts.py",
+        "license": "Apache-2.0",
+        "patches": [
+          {
+            "path": "integrations/autoresearch_neutral.py",
+            "sha256": "617dade4f112d1a0251c12333934421bd3345ce9734d2ed953a237dc68a4b61a"
+          },
+          {
+            "path": "integrations/ai-scientist-v2/run_neutral.py",
+            "sha256": "f471badd709d1d0bf4c7dd183e9174f9fa96ba61c10f7c8c785b3b5c1994a5bd"
+          }
+        ]
+      },
+      {
+        "method": "openevolve",
+        "repository": "https://github.com/algorithmicsuperintelligence/openevolve.git",
+        "commit": "411fb59c886c18704caaffb611e17cf9e7d824d2",
+        "entrypoint": "openevolve-run.py",
+        "license": "Apache-2.0",
+        "patches": [
+          {
+            "path": "integrations/autoresearch_neutral.py",
+            "sha256": "617dade4f112d1a0251c12333934421bd3345ce9734d2ed953a237dc68a4b61a"
+          },
+          {
+            "path": "integrations/openevolve/run_neutral.py",
+            "sha256": "e998242d1f736e36175b07bd0240d935536d304c437325b5ecab0fa6cdf984c8"
+          }
+        ]
+      },
+      {
+        "method": "adaevolve",
+        "repository": "https://github.com/skydiscover-ai/skydiscover.git",
+        "commit": "59643ef8e7aa9ae071e86028d9ba56849fad0d80",
+        "entrypoint": "skydiscover/cli.py",
+        "license": "Apache-2.0",
+        "patches": [
+          {
+            "path": "integrations/autoresearch_neutral.py",
+            "sha256": "617dade4f112d1a0251c12333934421bd3345ce9734d2ed953a237dc68a4b61a"
+          },
+          {
+            "path": "integrations/adaevolve/run_neutral.py",
+            "sha256": "61810c5fe6f1345d5ac0f23bb56549621fc656aac720f791afb7fc654e87cf83"
+          }
+        ]
+      }
+    ]
+  }
+  
+  
+  
+  
+  
+  
